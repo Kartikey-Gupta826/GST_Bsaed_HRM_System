@@ -8,6 +8,14 @@ A task management app for a company workspace. A company is registered using its
 - Backend: https://gst-bsaed-hrm-system.onrender.com
 - Repository: https://github.com/Kartikey-Gupta826/GST_Bsaed_HRM_System
 
+## Demo
+
+-Test accounts (password for all: Password123)
+-Admin: admin@demo.test
+-Manager: manager@demo.test
+-Team Lead: lead@demo.test
+-Employee: employee@demo.test
+
 ## Features
 
 - Company signup with a live GST portal lookup (you type the CAPTCHA yourself)
