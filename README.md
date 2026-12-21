@@ -4,9 +4,9 @@ A task management app for a company workspace. A company is registered using its
 
 ## Links
 
-- Frontend: _to be added after deployment_
-- Backend: _to be added after deployment_
-- Repository: _to be added_
+- Frontend: https://hrm-three-rosy.vercel.app
+- Backend: https://gst-bsaed-hrm-system.onrender.com
+- Repository: https://github.com/Kartikey-Gupta826/GST_Bsaed_HRM_System
 
 ## Features
 
