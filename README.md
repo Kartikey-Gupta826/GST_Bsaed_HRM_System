@@ -64,6 +64,10 @@ Never commit a real `.env` file.
 
 On Render's free plan the backend sleeps when idle, so the first request can be slow.
 
+## Demo video
+
+[Watch on Loom](https://www.loom.com/share/937bb87b80d044fdba74707e909d6104)
+
 ## More
 
 - [Architecture, data model and permissions](./ARCHITECTURE.md)
